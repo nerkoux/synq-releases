@@ -1,0 +1,22 @@
+{
+  "version": "0.4.2",
+  "date": "2026-12-08",
+  "notes": "Android Auto: play your computer in the car.\n\n### Android\n- **Android Auto.** SYNQ shows up in the car as a media app. It lists the\n  computers on the phone's network (the last one first). Tap one, or say\n  \"Hey Google, play <computer> on SYNQ\", and it plays. What plays on the\n  computer shows on the car screen, with play/pause, next and previous.\n  Errors are spelled out in the car: no computer found, the computer is\n  busy, or this phone needs pairing first.\n- **Plays nicely with other audio.** Starting SYNQ pauses other media\n  apps. A call or a navigation prompt silences SYNQ for a moment and it\n  comes back on its own. Another app starting to play pauses SYNQ; the\n  session stays connected and play resumes it.\n- **Pause from a headset or the car** pauses the computer's app when it\n  can, otherwise it silences the phone and keeps the session.\n- The last computer is remembered for sessions started from the car too.",
+  "windows": {
+    "url": "https://github.com/nerkoux/synq-releases/releases/download/v0.4.2/SYNQ-Setup-0.4.2.exe",
+    "sha256": "7e7b06362c5435ea7906264388bacc49a380cce50ba94f37f63e75b5989d5e5b",
+    "size": 23077376
+  },
+  "android": {
+    "url": "https://github.com/nerkoux/synq-releases/releases/download/v0.4.2/SYNQ-0.4.2.apk",
+    "sha256": "75528770b262d481fa3e563ebf57283a9c04240fc44c5acebc0bacbcb302ee88",
+    "size": 4532376,
+    "version_code": 402
+  },
+  "macos": {
+    "url": "https://github.com/nerkoux/synq-releases/releases/download/v0.4.2/SYNQ-0.4.2-macos.dmg",
+    "sha256": "0b21a3f2f46c357a80ad2592cce8ba37bff97d3fa80efa81e57f6700aa40ce89",
+    "size": 10215005
+  },
+  "signature": "cf40d1989bbecc30fdf56cb7542f40335b9329e3a8108c5647b8cdb609dfc7a9dc4fb574f58f8fd7c03b104d8f1dd282a8eeffb66553afb87a28d2f429e78a0e"
+}
